@@ -1,0 +1,6 @@
+INFO Application started
+INFO User logged in
+ERROR DB connection failed
+WARN Disk almost full
+ERROR Timeout occurred
+INFO Job completed
